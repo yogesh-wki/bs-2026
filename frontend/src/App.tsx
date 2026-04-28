@@ -1,24 +1,18 @@
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card"
+import { BrowserRouter, Route, Routes } from "react-router-dom"
+import LoginPage from "./pages/login"
+import RegisterPage from "./pages/register"
+import GroupsPage from "./pages/groups"
+
 
 function App() {
   return (
-    <Card className="max-w-sm">
-      <CardHeader>
-        <CardTitle>Project Overview</CardTitle>
-        <CardDescription>
-          Track progress and recent activity for your Vite app.
-        </CardDescription>
-      </CardHeader>
-      <CardContent>
-        Your design system is ready. Start building your next component.
-      </CardContent>
-    </Card>
+    <BrowserRouter>
+      <Routes>
+        <Route path="login" element={<LoginPage/>} />
+        <Route path="register" element={<RegisterPage/>} />
+        <Route path="groups" element={<GroupsPage/>} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
