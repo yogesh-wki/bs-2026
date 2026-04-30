@@ -1,8 +1,9 @@
-import React from 'react'
-
+import LoginForm from '@/components/login-form'
 function LoginPage() {
   return (
-    <div>L</div>
+    <div>
+      <LoginForm />
+    </div>
   )
 }
 
